@@ -2,7 +2,7 @@
 
 All notable changes to TraceGuard are documented in this file.
 
-## [Unreleased]
+## [1.9.0] - 2026-12-03
 
 ### Added
 
@@ -15,6 +15,7 @@ All notable changes to TraceGuard are documented in this file.
 - Added `agent_version`, `kernel_release`, `os_name`, `response_mode`, `commands_enabled`, `policy_remote_sha256` (the SHA-256 of the remote policy document in use), export health (`export_dropped_records`, `export_dropped_alerts`, `export_rejected_batches`, `export_spool_batches`, `export_queue_depth`), and up to 64 `active_responses` to the heartbeat.
 - Response records now carry the `alert_id` of the alert that caused them, or `command_id` for command actions.
 - Added `traceguard_event_export_total{status="lost"}` and `{status="lost_priority"}` for records in batches that could be neither sent nor spooled. Previously these were counted only as one `error` per batch.
+- Added `docs/manager.md`, a guide to connecting an agent to TraceGuard Manager.
 
 ### Changed
 
